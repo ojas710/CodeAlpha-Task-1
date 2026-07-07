@@ -16,9 +16,13 @@ LinguaAI Pro is a full-stack, fully open (no login required) translation platfor
 
 ## 📸 Preview
 
-_Add screenshots/demo GIF here once the UI is deployed._
+<img width="1497" height="893" alt="image" src="https://github.com/user-attachments/assets/f8ea2e3c-f713-4285-879a-04fc437fe580" />
+<img width="1487" height="962" alt="image" src="https://github.com/user-attachments/assets/42586035-51c5-48a0-8143-0846357e239a" />
+<img width="1468" height="947" alt="image" src="https://github.com/user-attachments/assets/643c10fb-3ced-4a30-9cd6-fe9ae9f74872" />
+<img width="1243" height="780" alt="image" src="https://github.com/user-attachments/assets/d232e141-076b-4c0f-816b-bdf5d250e408" />
 
-`[ Landing Page Screenshot ]`  `[ Dashboard Screenshot ]`  `[ Translator Screenshot ]`
+
+
 
 ---
 
